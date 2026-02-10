@@ -1,0 +1,127 @@
+.services-intro {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.services-detailed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 48px;
+}
+
+.service-detailed-card {
+  background-color: var(--white);
+  padding: 56px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+  border-left: 6px solid var(--accent-color);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-detailed-card:hover {
+  transform: translateY(-12px);
+  box-shadow: var(--shadow-lg);
+  border-left-width: 12px;
+}
+
+.service-header {
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-large-icon {
+  font-size: 3rem;
+  margin-bottom: 24px;
+  color: var(--primary-color);
+  transition: transform 0.4s ease;
+}
+
+.service-detailed-card:hover .service-large-icon {
+  transform: scale(1.1) rotate(-5deg);
+  color: var(--accent-color);
+}
+
+.service-header h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.85rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: var(--primary-dark);
+}
+
+.service-description {
+  color: var(--dark-grey);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 32px;
+  min-height: 80px;
+}
+
+.service-features {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.service-features li {
+  padding: 8px 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--primary-dark);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.service-features li::before {
+  content: '→';
+  color: var(--accent-color);
+  font-weight: 800;
+}
+
+.process-section {
+  background-color: var(--light-grey);
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 48px;
+  margin-top: 64px;
+}
+
+.process-step {
+  text-align: left;
+  border-top: 2px solid var(--primary-color);
+  padding-top: 24px;
+}
+
+.step-number {
+  font-family: 'Outfit', sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--accent-color);
+  line-height: 1;
+  margin-bottom: 16px;
+  opacity: 0.3;
+}
+
+.process-step h4 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.process-step p {
+  line-height: 1.7;
+}
+
+@media (max-width: 992px) {
+  .services-detailed-grid {
+    grid-template-columns: 1fr;
+  }
+}
